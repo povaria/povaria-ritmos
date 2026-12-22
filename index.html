@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>POV Ritmos — Povaria | Memória da Cultura Popular Brasileira</title>
+<meta name="description" content="O app Povaria Ritmos: loops da cultura popular brasileira por instrumento, mixer, BPM sem mudar o tom, gravação e exportação com crédito — e um catálogo vivo para registrar cantigas nunca gravadas oficialmente.">
+<meta property="og:title" content="POV Ritmos — Povaria">
+<meta property="og:description" content="A cultura popular se aprende tocando junto. Loops por instrumento, registro e catálogo da cultura popular brasileira.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="imagens/ritmo-jongo.jpg">
+<style>
+:root{--terra:#B34700;--terra-esc:#8a3600;--tinta:#231c18;--mut:#75665c;--fundo:#fffcf8;--card:#fff;--borda:#eadfd4;--creme:#f7ecdf}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fundo);color:var(--tinta);line-height:1.55}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(255,252,248,.94);border-bottom:1px solid var(--borda);z-index:5}
+header .wrap{display:flex;align-items:center;gap:16px;padding-top:10px;padding-bottom:10px}
+header img{height:34px;width:auto}
+header nav{margin-left:auto;display:flex;gap:18px;font-size:.95rem}
+header a{color:var(--tinta);text-decoration:none}
+header a:hover{color:var(--terra)}
+@media(max-width:640px){header nav{display:none}}
+.hero{padding:56px 0 40px;text-align:center}
+.hero .logo{height:74px;width:auto;margin:0 auto 8px}
+.hero .slogan{letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:var(--terra);font-weight:700}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.12;margin:18px auto 14px;max-width:760px}
+.hero p{max-width:680px;margin:0 auto;color:var(--mut);font-size:1.12rem}
+.cta{display:inline-block;margin-top:26px;background:var(--terra);color:#fff;text-decoration:none;font-weight:700;padding:14px 28px;border-radius:999px}
+.cta:hover{background:var(--terra-esc)}
+.cta-nota{display:block;margin-top:10px;color:var(--mut);font-size:.9rem}
+.telas{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;padding:26px 0 8px}
+.telas figure{width:min(250px,72vw)}
+.telas img{border-radius:28px;box-shadow:0 14px 34px rgba(90,45,10,.18)}
+.telas figcaption{text-align:center;color:var(--mut);font-size:.9rem;margin-top:10px}
+section{padding:52px 0}
+section h2{font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.2;margin-bottom:14px}
+section .intro{color:var(--mut);max-width:720px;font-size:1.05rem}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--borda);border-radius:18px;padding:22px}
+.card h3{font-size:1.12rem;margin-bottom:8px}
+.card p{color:var(--mut)}
+.card .tag{display:inline-block;background:var(--creme);color:var(--terra-esc);font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:3px 10px;margin-bottom:12px}
+.destaque{background:var(--tinta);color:#fdf6ee}
+.destaque .intro{color:#d8c8b8}
+.destaque .card{background:#2e2620;border-color:#453a31}
+.destaque .card p{color:#d8c8b8}
+.destaque .tag{background:var(--terra);color:#fff}
+.cantigas{background:linear-gradient(180deg,var(--creme),var(--fundo))}
+.autor{display:grid;grid-template-columns:220px 1fr;gap:32px;align-items:start;margin-top:10px}
+.autor img{border-radius:22px;width:220px;height:220px;object-fit:cover}
+.autor p{color:var(--mut);margin-bottom:12px;max-width:680px}
+.autor strong{color:var(--tinta)}
+@media(max-width:640px){.autor{grid-template-columns:1fr}.autor img{width:160px;height:160px}}
+.em-breve{border:1.5px dashed var(--terra);border-radius:18px;padding:22px;background:#fff}
+footer{border-top:1px solid var(--borda);padding:34px 0 44px;color:var(--mut);font-size:.95rem}
+footer .logo{height:40px;width:auto;margin-bottom:12px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<img src="imagens/logo-povaria.png" alt="Povaria">
+<nav>
+<a href="#app">O app</a><a href="#registro">Registro e catálogo</a><a href="#cantigas">Cantigas</a><a href="#autor">O autor</a>
+</nav>
+</div></header>
+
+<main>
+<div class="hero wrap">
+<img class="logo" src="imagens/logo-povaria.png" alt="Povaria">
+<p class="slogan">Memória da Cultura Popular Brasileira</p>
+<h1>A cultura popular se aprende tocando junto.</h1>
+<p>O <strong>POV Ritmos</strong> é o app da Povaria para estudar, tocar e registrar os ritmos da cultura popular brasileira: cada instrumento em sua faixa, no seu andamento, com crédito de quem gravou — e com a história de quem mantém essa memória viva.</p>
+<a class="cta" href="#interesse">Quero saber do lançamento</a>
+<span class="cta-nota">App em fase final de testes. Em breve nas lojas — sem data prometida, com aviso para quem deixar o interesse.</span>
+<div class="telas">
+<figure><img src="imagens/tela-home.jpg" alt="Tela inicial do POV Ritmos com os ritmos"><figcaption>Ritmos e variações</figcaption></figure>
+<figure><img src="imagens/tela-mixer.jpg" alt="Tela de Ritmo com mixer por instrumento"><figcaption>Mixer por instrumento</figcaption></figure>
+<figure><img src="imagens/tela-detalhe.jpg" alt="Detalhe do Ritmo com história e mestres"><figcaption>História, mestres e crédito</figcaption></figure>
+</div>
+</div>
+
+<section id="app"><div class="wrap">
+<h2>Um loop para tocar junto, não um metrônomo disfarçado</h2>
+<p class="intro">Cada ritmo é gravado instrumento por instrumento. Você monta a roda do seu jeito: tira, põe, abaixa, acelera — e entra tocando.</p>
+<div class="grade">
+<div class="card"><span class="tag">Mixer</span><h3>Cada instrumento em sua faixa</h3><p>Volume e mudo por instrumento, faixas sincronizadas no mesmo ciclo. Estude uma parte isolada ou ouça a roda inteira.</p></div>
+<div class="card"><span class="tag">Andamento</span><h3>BPM sem mudar o tom</h3><p>Acelere para o palco ou desacelere para aprender, de 40 a 260 BPM, mantendo o timbre dos tambores. Metrônomo com click marcando o tempo junto do loop.</p></div>
+<div class="card"><span class="tag">Gravação</span><h3>Grave sua faixa e seu vídeo</h3><p>Contagem de 4 tempos e você entra junto do loop, alinhado ao ciclo. Vídeo com marca “Criado com Povaria” e áudio sem clipar.</p></div>
+<div class="card"><span class="tag">Exportação</span><h3>Leve sua mixagem, com crédito</h3><p>Exporte em MP3 com qualidade, fade in/out e tags com o nome do app, do autor do loop e o seu. Autoria registrada no arquivo, não só na tela.</p></div>
+<div class="card"><span class="tag">Offline</span><h3>Funciona sem internet</h3><p>Baixou, tocou: na roda, na escola, na estrada. Sem anúncios.</p></div>
+<div class="card"><span class="tag">Cultura</span><h3>Mais que o som: o contexto</h3><p>Detalhe de cada ritmo com história, território e fonte; fichas de mestres, grupos, professores e espaços; e uma Loja para aprender e comprar de quem faz.</p></div>
+</div>
+</div></section>
+
+<section id="registro" class="destaque"><div class="wrap">
+<h2>Registro e catálogo da cultura popular</h2>
+<p class="intro">O Povaria nasce de uma convicção: ritmo sem nome, sem território e sem autor vira só “base”. Aqui, cada loop é um registro — quem gravou, de onde vem, a que tradição pertence.</p>
+<div class="grade">
+<div class="card"><span class="tag">Crédito</span><h3>Autor do loop em destaque</h3><p>Um loop gravado por um mestre tem um valor maior. O nome de quem tocou aparece no card, no arquivo exportado e nos termos de uso.</p></div>
+<div class="card"><span class="tag">Catálogo</span><h3>Ritmo, variação, loop</h3><p>A organização respeita como a cultura vive: um ritmo tem variações, cada variação tem seus loops e seus instrumentos, com história e fonte.</p></div>
+<div class="card"><span class="tag">Memória</span><h3>Mestres, grupos e espaços</h3><p>Fichas de quem ensina, de quem toca e de onde a roda acontece — para o estudo virar encontro, e o encontro virar continuidade.</p></div>
+</div>
+</div></section>
+
+<section id="cantigas" class="cantigas"><div class="wrap">
+<h2>Cantigas que nunca foram gravadas oficialmente</h2>
+<p class="intro">Muita cantiga vive só na memória de quem canta: ponto, ladainha, canto de trabalho, cantiga de roda que nunca entrou num estúdio nem num disco. Quando a memória se vai, a cantiga vai junto.</p>
+<p class="intro" style="margin-top:12px">O Povaria quer ser também esse lugar de registro: catalogar e gravar essas cantigas com nome, origem e crédito de quem as guarda, ligadas ao ritmo que as acompanha — para que possam ser estudadas, ensinadas e cantadas de novo, sem apagar de onde vieram.</p>
+<div class="grade">
+<div class="card"><span class="tag">Registro</span><h3>Gravar antes que se perca</h3><p>Registrar a cantiga na voz de quem a mantém, com o contexto da comunidade e da tradição.</p></div>
+<div class="card"><span class="tag">Catálogo</span><h3>Encontrar pelo ritmo</h3><p>Cantigas ligadas aos ritmos e variações do catálogo, para estudar canto e toque juntos.</p></div>
+<div class="card"><span class="tag">Crédito</span><h3>Quem guarda, assina</h3><p>Autoria e guarda reconhecidas em cada registro, como já acontece com os loops.</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Em breve</h2>
+<div class="em-breve">
+<p><strong>Meus Loops e Minhas Criações</strong> — cadastrar os seus próprios loops e criar músicas sobre eles, com voz, violão, cavaquinho e o que você tocar, num perfil público para compartilhar. Recurso em desenho, ainda não disponível no app.</p>
+</div>
+</div></section>
+
+<section id="autor"><div class="wrap">
+<h2>O autor</h2>
+<div class="autor">
+<img src="imagens/apoena-machado.jpg" alt="Apoena Machado">
+<div>
+<p><strong>Apoena Machado</strong> — Apoena é nome indígena e significa <strong>“aquele que enxerga longe”</strong>. Cantador, brincante, arte-educador e pesquisador da música popular brasileira, ele criou o <strong>Jongo do Cerrado</strong> em Brasília e integra rodas de samba de roda, capoeira angola e jongo.</p>
+<p>Também é desenvolvedor de sistemas há mais de 20 anos. O Povaria junta esses dois ofícios: a tecnologia a serviço da memória, para que o toque de um mestre possa ser estudado em qualquer lugar — sem perder o nome de quem tocou.</p>
+<p>Instagram: <a href="https://www.instagram.com/apoenamachado">@apoenamachado</a></p>
+</div>
+</div>
+</div></section>
+
+<section id="interesse"><div class="wrap">
+<h2>Quer tocar junto?</h2>
+<p class="intro">O POV Ritmos está em fase final de testes e ainda não está publicado nas lojas. Deixe seu interesse pelo Instagram do autor e seja avisado no lançamento.</p>
+<a class="cta" href="https://www.instagram.com/apoenamachado">Falar com o autor</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<img class="logo" src="imagens/logo-povaria.png" alt="Povaria">
+<p>Povaria — Memória da Cultura Popular Brasileira. POV Ritmos, app em testes; preços e lojas serão anunciados no lançamento.</p>
+</div></footer>
+</body>
+</html>
